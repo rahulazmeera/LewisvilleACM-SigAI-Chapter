@@ -93,7 +93,7 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
 }
 .brand:hover { text-decoration: none; }
 .brand em { color: var(--sunset); font-style: normal; }
-.brand-logo { display: block; width: 34px; height: 34px; }
+.brand-logo { display: block; width: auto; height: 40px; }
 
 .brand-mark {
   position: relative;
