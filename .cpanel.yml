@@ -1,0 +1,7 @@
+---
+deployment:
+  tasks:
+    # Copy the site into the web root. Change DEPLOYPATH for an addon domain or subdomain.
+    - export DEPLOYPATH=$HOME/public_html/
+    - /bin/cp index.html tech-talks.html styles.css script.js $DEPLOYPATH
+    - /bin/cp -R assets $DEPLOYPATH
