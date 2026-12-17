@@ -445,6 +445,8 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
 }
 .footer-inner p { margin: 8px 0 0; }
 .footer-brand img { display: block; height: auto; max-width: 260px; }
+.footer-logo { display: flex; align-items: center; gap: 14px; }
+.footer-logo .footer-mark { height: 50px; width: auto; flex: none; }
 .footer-links { list-style: none; display: flex; flex-wrap: wrap; gap: 18px; margin: 0; padding: 0; }
 .footer-links a { color: var(--muted); font-size: 0.92rem; }
 .muted { color: var(--muted); font-size: 0.88rem; }
