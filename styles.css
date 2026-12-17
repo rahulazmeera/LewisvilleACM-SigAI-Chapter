@@ -376,6 +376,9 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
 .talk-details dd { margin: 2px 0 0; font-family: var(--font-display); font-weight: 600; color: var(--navy); }
 .talk-note { color: var(--muted); font-size: 0.95rem; margin: 0 0 20px; }
 
+.events-subtitle { margin: 8px 0 14px; font-size: 1.1rem; color: var(--muted); }
+.event-past .event-date { background: var(--muted); }
+
 /* ---------- Officers ---------- */
 .officers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .officer {
