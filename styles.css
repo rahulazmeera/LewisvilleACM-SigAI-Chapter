@@ -343,6 +343,39 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
 .event-body p { margin: 0 0 4px; color: var(--muted); font-size: 0.96rem; }
 .event-meta { font-size: 0.85rem !important; color: var(--sunset); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; }
 
+/* ---------- Tech Talks ---------- */
+.page-hero {
+  padding-block: clamp(48px, 9vw, 88px);
+  border-bottom: 1px solid var(--border);
+  background:
+    radial-gradient(60% 70% at 12% 0%, rgba(31, 111, 235, 0.12), transparent 60%),
+    radial-gradient(55% 60% at 100% 8%, rgba(208, 86, 31, 0.14), transparent 62%),
+    linear-gradient(180deg, #fdf9f0, var(--bg));
+}
+.page-hero h1 { font-size: clamp(2.1rem, 6vw, 3.2rem); margin: 0 0 16px; }
+.page-hero .lede { margin: 0; }
+.nav-links a[aria-current="page"] { color: var(--navy); }
+
+.talk {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--sunset);
+  border-radius: var(--radius);
+  padding: 26px;
+  box-shadow: var(--shadow-sm);
+}
+.talk .event-date { align-self: start; padding: 16px 0; }
+.talk .event-day { font-size: 2rem; }
+.talk-status { margin: 0 0 6px; color: var(--sunset); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; }
+.talk-body h3 { margin: 0 0 16px; font-size: 1.35rem; }
+.talk-details { display: flex; flex-wrap: wrap; gap: 14px 40px; margin: 0 0 18px; }
+.talk-details dt { font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); }
+.talk-details dd { margin: 2px 0 0; font-family: var(--font-display); font-weight: 600; color: var(--navy); }
+.talk-note { color: var(--muted); font-size: 0.95rem; margin: 0 0 20px; }
+
 /* ---------- Officers ---------- */
 .officers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .officer {
@@ -460,6 +493,8 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
   .nav-cta { text-align: center; margin-top: 8px; }
   .cards, .officers, .join-grid { grid-template-columns: 1fr; }
   .event { grid-template-columns: 72px 1fr; gap: 14px; padding: 16px; }
+  .talk { grid-template-columns: 1fr; gap: 16px; padding: 20px; }
+  .talk .event-date { width: 84px; }
   .hero-stats { gap: 24px; }
   .hero::after { width: 300px; right: -100px; }
 }
