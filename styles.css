@@ -376,6 +376,27 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
 .talk-details dd { margin: 2px 0 0; font-family: var(--font-display); font-weight: 600; color: var(--navy); }
 .talk-note { color: var(--muted); font-size: 0.95rem; margin: 0 0 20px; }
 
+.talk-featured .btn + .btn { margin-left: 8px; }
+.speakers { display: grid; gap: 20px; }
+.speaker {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--star-red);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+.speaker-keynote { border-top-color: var(--sunset); }
+.speaker-photo { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; object-position: center 25%; box-shadow: 0 0 0 3px rgba(224, 168, 61, 0.6); }
+.speaker-role { margin: 0 0 4px; color: var(--sunset); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; }
+.speaker-body h3 { margin: 0 0 8px; font-size: 1.3rem; }
+.speaker-title { margin: 0 0 10px; font-family: var(--font-display); font-weight: 600; color: var(--navy); }
+.speaker-abstract, .speaker-bio { margin: 0 0 12px; color: var(--muted); font-size: 0.96rem; }
+.talk-image { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-sm); margin-bottom: 16px; }
+
 .events-subtitle { margin: 8px 0 14px; font-size: 1.1rem; color: var(--muted); }
 .event-past .event-date { background: var(--muted); }
 
@@ -499,6 +520,8 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
   .cards, .officers, .join-grid { grid-template-columns: 1fr; }
   .event { grid-template-columns: 72px 1fr; gap: 14px; padding: 16px; }
   .talk { grid-template-columns: 1fr; gap: 16px; padding: 20px; }
+  .speaker { grid-template-columns: 1fr; justify-items: start; padding: 20px; }
+  .talk-featured .btn + .btn { margin: 8px 0 0; }
   .talk .event-date { width: 84px; }
   .hero-stats { gap: 24px; }
   .hero::after { width: 300px; right: -100px; }
