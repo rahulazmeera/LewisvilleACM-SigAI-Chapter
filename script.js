@@ -21,23 +21,23 @@ if (toggle && links) {
 const yearEl = document.getElementById('year');
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-// Tech Talk sharing: LinkedIn share link and copyable caption
-const shareLink = document.getElementById('share-linkedin');
-if (shareLink && location.protocol.startsWith('http')) {
-  shareLink.href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(location.href.split('#')[0]);
-}
+// Tech Talk sharing: LinkedIn share links and copyable captions
+document.querySelectorAll('.js-linkedin-share').forEach((a) => {
+  if (location.protocol.startsWith('http')) {
+    a.href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(location.href.split('#')[0]);
+  }
+});
 
-const copyBtn = document.getElementById('copy-caption');
-const caption = document.getElementById('share-caption');
-if (copyBtn && caption) {
-  copyBtn.addEventListener('click', async () => {
+document.querySelectorAll('.js-copy-caption').forEach((btn) => {
+  btn.addEventListener('click', async () => {
+    const caption = btn.closest('.poster-body').querySelector('[data-caption]');
     try {
       await navigator.clipboard.writeText(caption.textContent.trim());
-      copyBtn.textContent = 'Copied!';
+      btn.textContent = 'Copied!';
     } catch (e) {
-      copyBtn.textContent = 'Press Ctrl/Cmd+C to copy';
+      btn.textContent = 'Copy manually';
       window.getSelection().selectAllChildren(caption);
     }
-    setTimeout(() => { copyBtn.textContent = 'Copy caption'; }, 2500);
+    setTimeout(() => { btn.textContent = 'Copy caption'; }, 2500);
   });
-}
+});

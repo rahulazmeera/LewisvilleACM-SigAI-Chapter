@@ -398,7 +398,14 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
 .speaker-abstract, .speaker-bio { margin: 0 0 12px; color: var(--muted); font-size: 0.96rem; }
 .talk-image { display: block; width: 100%; max-width: 420px; height: auto; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-sm); margin-bottom: 16px; }
 
-.share-caption { margin: 0 0 16px; padding: 16px 20px; max-width: 70ch; background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--wheat); border-radius: var(--radius); color: var(--muted); font-size: 0.96rem; }
+.posters { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.poster-card { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-sm); }
+.poster-thumb { display: block; width: 100%; height: auto; }
+.poster-body { padding: 18px 20px 20px; }
+.poster-body h3 { margin: 0 0 14px; font-size: 1.15rem; }
+.poster-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.poster-actions .btn { padding: 9px 16px; font-size: 0.9rem; }
+.share-caption { margin: 0; color: var(--muted); font-size: 0.88rem; }
 
 .events-subtitle { margin: 8px 0 14px; font-size: 1.1rem; color: var(--muted); }
 .event-past .event-date { background: var(--muted); }
@@ -523,6 +530,7 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
   .cards, .officers, .join-grid { grid-template-columns: 1fr; }
   .event { grid-template-columns: 72px 1fr; gap: 14px; padding: 16px; }
   .talk { grid-template-columns: 1fr; gap: 16px; padding: 20px; }
+  .posters { grid-template-columns: 1fr; }
   .speaker { grid-template-columns: 1fr; justify-items: start; padding: 20px; }
   .talk-featured .btn + .btn { margin: 8px 0 0; }
   .talk .event-date { width: 84px; }
