@@ -396,7 +396,7 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
 .speaker-body h3 { margin: 0 0 8px; font-size: 1.3rem; }
 .speaker-title { margin: 0 0 10px; font-family: var(--font-display); font-weight: 600; color: var(--navy); }
 .speaker-abstract, .speaker-bio { margin: 0 0 12px; color: var(--muted); font-size: 0.96rem; }
-.talk-image { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-sm); margin-bottom: 16px; }
+.talk-image { display: block; width: 100%; max-width: 640px; height: auto; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-sm); margin-bottom: 16px; }
 
 .events-subtitle { margin: 8px 0 14px; font-size: 1.1rem; color: var(--muted); }
 .event-past .event-date { background: var(--muted); }
