@@ -399,7 +399,6 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
 .talk-image { display: block; width: 100%; max-width: 420px; height: auto; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-sm); margin-bottom: 16px; }
 
 .share-caption { margin: 0 0 16px; padding: 16px 20px; max-width: 70ch; background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--wheat); border-radius: var(--radius); color: var(--muted); font-size: 0.96rem; }
-button.btn { cursor: pointer; font: inherit; font-weight: 600; }
 
 .events-subtitle { margin: 8px 0 14px; font-size: 1.1rem; color: var(--muted); }
 .event-past .event-date { background: var(--muted); }
